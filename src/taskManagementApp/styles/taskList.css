@@ -1,0 +1,11 @@
+.task-item {
+  display: flex;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

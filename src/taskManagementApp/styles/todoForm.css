@@ -1,0 +1,15 @@
+.form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.input [type="text"] {
+  flex: 1;
+  padding: 2px;
+}
+
+#button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
